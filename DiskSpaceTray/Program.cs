@@ -234,6 +234,7 @@ static class Program
     {
         ApplicationConfiguration.Initialize(); // sets PerMonitorV2 before WPF starts
         var app = new System.Windows.Application { ShutdownMode = System.Windows.ShutdownMode.OnExplicitShutdown };
+        Autorun.Register();
         using var tray = new TrayContext();
         app.Run();
     }
